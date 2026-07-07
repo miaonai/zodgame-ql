@@ -101,11 +101,9 @@ qhMq_2132_saltkey=xxxxxxxx; qhMq_2132_auth=xxxxxxxx; ...
 - 请遵守 ZodGame 论坛的用户协议和相关法律法规
 - 过度频繁的自动化操作可能导致 IP 或账号被限制，建议保持默认执行频率
 
-## Star History
+## Star 支持
 
-如果这个项目对你有帮助，欢迎给个 ⭐ Star 支持一下！
-
-[![Star History Chart](https://api.star-history.com/svg?repos=miaonai/zodgame-ql&type=Date)](https://star-history.com/#miaonai/zodgame-ql&Date)
+如果这个项目对你有帮助，欢迎给个 ⭐ Star！
 
 ## License
 
