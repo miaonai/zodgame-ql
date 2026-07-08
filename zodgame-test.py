@@ -3,7 +3,7 @@
 
 """
 Zodgame 自动签到 + 广告任务 (青龙面板版 - 测试版)
-cron: 30 7 * * *
+cron: 0 8 * * *
 new Env('Zodgame测试');
 
 纯 HTTP 实现，无需浏览器依赖。
